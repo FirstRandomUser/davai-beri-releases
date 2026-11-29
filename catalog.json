@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "package": "com.jayaplayer.tv",
+      "name": "Jaya Player",
+      "desc": {
+        "en": "IPTV player for TV",
+        "ru": "IPTV-плеер для ТВ",
+        "kk": "Теледидарға арналған IPTV-плеер",
+        "de": "IPTV-Player für den Fernseher",
+        "fr": "Lecteur IPTV pour la TV",
+        "tr": "TV için IPTV oynatıcı",
+        "es": "Reproductor IPTV para TV"
+      },
+      "source": {
+        "type": "update_json",
+        "url": "https://github.com/FirstRandomUser/jaya-player-releases/releases/latest/download/update.json"
+      }
+    },
+    {
+      "package": "com.mightyplayer.tv",
+      "name": "Mighty Player",
+      "desc": {
+        "en": "Video player with torrents",
+        "ru": "Видеоплеер с торрентами",
+        "kk": "Торренттері бар бейнеплеер",
+        "de": "Videoplayer mit Torrents",
+        "fr": "Lecteur vidéo avec torrents",
+        "tr": "Torrent destekli video oynatıcı",
+        "es": "Reproductor de vídeo con torrents"
+      },
+      "source": {
+        "type": "github_releases",
+        "repo": "FirstRandomUser/mighty-player-releases",
+        "asset": "mighty-player-{code}-{abi}.apk",
+        "fallback_abi": "universal"
+      }
+    }
+  ]
+}
