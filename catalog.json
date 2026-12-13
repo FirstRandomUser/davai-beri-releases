@@ -36,6 +36,45 @@
         "asset": "mighty-player-{code}-{abi}.apk",
         "fallback_abi": "universal"
       }
+    },
+    {
+      "package": "ru.launcherhome",
+      "name": "Launcher Home",
+      "desc": {
+        "en": "Light home screen for TV",
+        "ru": "Лёгкий главный экран для ТВ",
+        "kk": "Теледидарға арналған жеңіл басты экран",
+        "de": "Leichter Startbildschirm für den Fernseher",
+        "fr": "Écran d'accueil léger pour la TV",
+        "tr": "TV için hafif ana ekran",
+        "es": "Pantalla de inicio ligera para TV"
+      },
+      "min_sdk": 21,
+      "source": {
+        "type": "github_releases",
+        "repo": "FirstRandomUser/launcher-home-releases",
+        "asset": "LauncherHome-{code}.apk"
+      }
+    },
+    {
+      "package": "com.ruslan.zaslon",
+      "name": "Заслон",
+      "desc": {
+        "en": "Ad and tracker blocker (DNS)",
+        "ru": "Блокировщик рекламы и трекеров (DNS)",
+        "kk": "Жарнама мен трекерлерді бұғаттағыш (DNS)",
+        "de": "Werbe- und Trackerblocker (DNS)",
+        "fr": "Bloqueur de pubs et de traqueurs (DNS)",
+        "tr": "Reklam ve izleyici engelleyici (DNS)",
+        "es": "Bloqueador de anuncios y rastreadores (DNS)"
+      },
+      "min_sdk": 30,
+      "since_format": 2,
+      "source": {
+        "type": "github_releases",
+        "repo": "FirstRandomUser/zaslon-releases",
+        "asset": "Zaslon-v{ver}.apk"
+      }
     }
   ]
 }
