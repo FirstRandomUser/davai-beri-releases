@@ -69,11 +69,9 @@
         "es": "Bloqueador de anuncios y rastreadores (DNS)"
       },
       "min_sdk": 30,
-      "since_format": 2,
       "source": {
-        "type": "github_releases",
-        "repo": "FirstRandomUser/zaslon-releases",
-        "asset": "Zaslon-v{ver}.apk"
+        "type": "update_json",
+        "url": "https://github.com/FirstRandomUser/zaslon-releases/releases/latest/download/update.json"
       }
     }
   ]
